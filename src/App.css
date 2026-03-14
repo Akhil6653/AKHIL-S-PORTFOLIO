@@ -1,0 +1,14 @@
+/* App-specific generic styles can go here, but most will be component-scoped */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+section {
+  padding: 6rem 0;
+}
